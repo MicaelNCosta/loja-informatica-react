@@ -1,0 +1,18 @@
+.banner {
+  background: radial-gradient(circle at 78% 16%, #2563eb60, transparent 28%), linear-gradient(135deg, #071329, #0b1d3a);
+  color: white;
+  padding: 26px 24px 100px;
+}
+.banner-conteudo { display: grid; gap: 48px; grid-template-columns: 210px 1fr 160px; margin: auto; max-width: 1160px; }
+.marca-loja { align-items: center; display: flex; gap: 10px; }
+.marca-loja > span { align-items: center; background: #c8ff52; border-radius: 8px 8px 18px; color: #071329; display: flex; font-size: 23px; font-weight: 900; height: 46px; justify-content: center; transform: rotate(-5deg); width: 46px; }
+.marca-loja strong, .marca-loja small { display: block; }
+.marca-loja small { color: #a9b6cb; font-size: 9px; letter-spacing: .2em; }
+.banner-texto b { color: #c8ff52; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.banner h1 { font-size: clamp(36px, 5vw, 64px); letter-spacing: -.055em; line-height: .98; margin: 13px 0 18px; }
+.banner p { color: #bcc8d9; line-height: 1.7; margin: 0; }
+.banner-resumo { align-self: end; border-left: 1px solid #ffffff33; padding-left: 22px; }
+.banner-resumo strong, .banner-resumo span { display: block; }
+.banner-resumo strong { color: #c8ff52; font-size: 42px; }
+.banner-resumo span { color: #a9b6cb; font-size: 12px; text-transform: uppercase; }
+@media (max-width: 800px) { .banner-conteudo { grid-template-columns: 1fr; } .banner-resumo { border-left: 0; border-top: 1px solid #ffffff33; padding: 18px 0 0; } }

@@ -1,0 +1,9 @@
+.secao { border-radius: 18px; margin-top: 30px; padding: 28px; }
+.secao-cabecalho { align-items: center; display: flex; justify-content: space-between; }
+.secao-cabecalho > div { align-items: center; display: flex; gap: 12px; }
+.secao-cabecalho > div span { border-radius: 999px; height: 30px; width: 5px; }
+.secao-cabecalho h3 { font-size: 24px; margin: 0; }
+.secao-cabecalho b { font-size: 12px; text-transform: uppercase; }
+.produtos { display: grid; gap: 18px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; }
+@media (max-width: 850px) { .produtos { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 580px) { .secao { padding: 20px; } .produtos { grid-template-columns: 1fr; } }

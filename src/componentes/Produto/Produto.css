@@ -1,0 +1,10 @@
+.produto { background: white; border: 1px solid #94a3b847; border-radius: 14px; box-shadow: 0 10px 25px #0f172a0f; overflow: hidden; transition: .18s; }
+.produto:hover { box-shadow: 0 16px 30px #0f172a1c; transform: translateY(-3px); }
+.produto-imagem { align-items: center; display: flex; height: 150px; justify-content: center; padding: 22px; position: relative; }
+.produto-imagem img { border-radius: 16px; height: 96px; object-fit: contain; width: 164px; }
+.produto-imagem span { background: #ffffffe6; border-radius: 999px; bottom: 10px; color: #475569; font-size: 10px; font-weight: 800; padding: 5px 9px; position: absolute; right: 10px; text-transform: uppercase; }
+.produto-informacoes { border-top: 1px solid #edf1f6; padding: 18px; }
+.produto-informacoes small { font-size: 10px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
+.produto-informacoes small.usado { color: #c2410c; }
+.produto-informacoes h4 { font-size: 16px; line-height: 1.35; margin: 8px 0 14px; min-height: 43px; }
+.produto-informacoes strong { color: #071329; font-size: 21px; }
